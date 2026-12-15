@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="t d">
+  <title id="t">Del libro impreso al libro-repositorio</title>
+  <desc id="d">Línea temporal de los formatos de publicación de Manovich, desde el libro impreso de 2001 hasta un hipotético libro-repositorio actual, y maqueta de ese repositorio con capítulos en Markdown, casos con escenas 3D y audio, incidencias, propuestas de cambio, traducciones y licencia Creative Commons.</desc>
+  <rect width="1200" height="660" rx="26" fill="#101b2f"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="66" fill="#ffffff" font-size="32" font-weight="700">Si Manovich lo escribiera hoy</text>
+    <text x="54" y="98" fill="#b9c9df" font-size="18">Del libro cerrado al libro como software: versionado, abierto y colectivo</text>
+
+    <!-- Línea temporal -->
+    <line x1="110" y1="170" x2="1090" y2="170" stroke="#2c4366" stroke-width="4"/>
+    <line x1="850" y1="170" x2="1090" y2="170" stroke="#5ce1e6" stroke-width="4"/>
+    <g font-size="14" text-anchor="middle">
+      <circle cx="110" cy="170" r="9" fill="#9fb4d3"/>
+      <text x="110" y="146" fill="#ffffff" font-weight="700">2001</text>
+      <text x="110" y="200" fill="#c6d5e8">Libro impreso</text>
+      <text x="110" y="219" fill="#7f97ba">MIT Press</text>
+
+      <circle cx="355" cy="170" r="9" fill="#9fb4d3"/>
+      <text x="355" y="146" fill="#ffffff" font-weight="700">2008</text>
+      <text x="355" y="200" fill="#c6d5e8">Borrador en PDF</text>
+      <text x="355" y="219" fill="#7f97ba">versionado y con licencia CC</text>
+
+      <circle cx="600" cy="170" r="9" fill="#9fb4d3"/>
+      <text x="600" y="146" fill="#ffffff" font-weight="700">2013</text>
+      <text x="600" y="200" fill="#c6d5e8">Edición en acceso abierto</text>
+      <text x="600" y="219" fill="#7f97ba">Bloomsbury, CC BY-NC</text>
+
+      <circle cx="845" cy="170" r="9" fill="#9fb4d3"/>
+      <text x="845" y="146" fill="#ffffff" font-weight="700">2021–2024</text>
+      <text x="845" y="200" fill="#c6d5e8">Capítulo a capítulo</text>
+      <text x="845" y="219" fill="#7f97ba">Artificial Aesthetics, en web</text>
+
+      <circle cx="1090" cy="170" r="12" fill="#5ce1e6"/>
+      <text x="1090" y="146" fill="#5ce1e6" font-weight="700">¿Hoy?</text>
+      <text x="1090" y="200" fill="#ffffff">Libro-repositorio</text>
+      <text x="1090" y="219" fill="#7f97ba">vivo y colaborativo</text>
+    </g>
+
+    <!-- Maqueta de repositorio -->
+    <rect x="54" y="258" width="620" height="340" rx="14" fill="#16243c" stroke="#2c4366"/>
+    <rect x="54" y="258" width="620" height="46" rx="14" fill="#20324e"/>
+    <rect x="54" y="290" width="620" height="14" fill="#20324e"/>
+    <circle cx="80" cy="281" r="6" fill="#ff6b6b"/><circle cx="100" cy="281" r="6" fill="#ffd166"/><circle cx="120" cy="281" r="6" fill="#06d6a0"/>
+    <text x="146" y="287" fill="#ffffff" font-size="16" font-weight="700">manovich / software-takes-command-reloaded</text>
+    <g font-family="'Courier New', Courier, monospace" font-size="16">
+      <text x="80" y="340" fill="#ffffff">• README.md</text>
+      <text x="420" y="340" fill="#7f97ba">índice y licencia</text>
+      <text x="80" y="374" fill="#ffffff">▸ capitulos/03-hibridacion.md</text>
+      <text x="420" y="374" fill="#7f97ba">texto versionado</text>
+      <text x="80" y="408" fill="#5ce1e6">▸ casos/spline/escena.splinecode</text>
+      <text x="420" y="408" fill="#7f97ba">escena 3D viva</text>
+      <text x="80" y="442" fill="#ffab8b">▸ casos/suno/variantes.mp3</text>
+      <text x="420" y="442" fill="#7f97ba">audio comparado</text>
+      <text x="80" y="476" fill="#ffffff">▸ datos/cuadernos.ipynb</text>
+      <text x="420" y="476" fill="#7f97ba">analítica cultural</text>
+      <text x="80" y="510" fill="#ffffff">▸ traducciones/es · ja · it</text>
+      <text x="420" y="510" fill="#7f97ba">forks comunitarios</text>
+      <text x="80" y="544" fill="#ffffff">• LICENSE</text>
+      <text x="420" y="544" fill="#7f97ba">Creative Commons</text>
+    </g>
+    <text x="80" y="580" fill="#9fb4d3" font-size="14">Maqueta hipotética: el repositorio no existe.</text>
+
+    <!-- Comunidad -->
+    <g font-size="16">
+      <rect x="704" y="258" width="442" height="74" rx="12" fill="#20324e"/>
+      <text x="726" y="288" fill="#ffffff" font-weight="700">Issues</text>
+      <text x="726" y="314" fill="#c6d5e8" font-size="15">Lectores proponen nuevos casos de hibridación</text>
+      <rect x="704" y="346" width="442" height="74" rx="12" fill="#20324e"/>
+      <text x="726" y="376" fill="#ffffff" font-weight="700">Pull requests</text>
+      <text x="726" y="402" fill="#c6d5e8" font-size="15">Correcciones y ampliaciones revisadas por el autor</text>
+      <rect x="704" y="434" width="442" height="74" rx="12" fill="#20324e"/>
+      <text x="726" y="464" fill="#ffffff" font-weight="700">Tags y releases</text>
+      <text x="726" y="490" fill="#c6d5e8" font-size="15">Ediciones fechadas: v1.0 (2013), v2.0 (2026)…</text>
+      <rect x="704" y="522" width="442" height="76" rx="12" fill="#1c2f4d" stroke="#5ce1e6"/>
+      <text x="726" y="553" fill="#5ce1e6" font-weight="700">Crowdsourcing</text>
+      <text x="726" y="579" fill="#c6d5e8" font-size="15">El libro evoluciona como Linux: por comunidad</text>
+    </g>
+    <text x="54" y="634" fill="#9fb4d3" font-size="14">Esquema elaborado con asistencia de IA. Fechas: Manovich (2001, 2008, 2013); Manovich y Arielli (2024). CC BY 4.0.</text>
+  </g>
+</svg>

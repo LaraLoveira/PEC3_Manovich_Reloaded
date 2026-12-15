@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="t d">
+  <title id="t">Estrategias de hibridación de Manovich aplicadas a Spline y Suno</title>
+  <desc id="d">Matriz de cuatro estrategias de hibridación descritas por Manovich (2013, pp. 195-197) con una valoración de uno a tres puntos para Spline y para Suno. La estrategia más intensa en ambos casos es usar un medio como interfaz de otro.</desc>
+  <rect width="1200" height="640" rx="26" fill="#101b2f"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="66" fill="#ffffff" font-size="32" font-weight="700">Estrategias de hibridación</text>
+    <text x="54" y="98" fill="#b9c9df" font-size="18">Manovich (2013, pp. 195–197) aplicado a los dos casos · ●●● intensidad alta</text>
+
+    <text x="54" y="150" fill="#9fb4d3" font-size="15" font-weight="700" letter-spacing="1.5">ESTRATEGIA</text>
+    <text x="470" y="150" fill="#5ce1e6" font-size="15" font-weight="700" letter-spacing="1.5">01 · SPLINE 3D</text>
+    <text x="830" y="150" fill="#ffab8b" font-size="15" font-weight="700" letter-spacing="1.5">02 · SUNO</text>
+
+    <!-- Fila 1 -->
+    <rect x="54" y="168" width="1092" height="92" rx="12" fill="#16243c"/>
+    <text x="76" y="205" fill="#ffffff" font-size="19" font-weight="700">Combinar tipos de medios</text>
+    <text x="76" y="232" fill="#c6d5e8" font-size="14">Sumar lenguajes para dar más información</text>
+    <text x="470" y="205" fill="#5ce1e6" font-size="22" letter-spacing="4">●●○</text>
+    <text x="470" y="234" fill="#c6d5e8" font-size="15">3D + interfaz HTML + datos en vivo</text>
+    <text x="830" y="205" fill="#ffab8b" font-size="22" letter-spacing="4">●○○</text>
+    <text x="830" y="234" fill="#c6d5e8" font-size="15">Letra + música: forma clásica de canción</text>
+
+    <!-- Fila 2 (destacada) -->
+    <rect x="54" y="272" width="1092" height="92" rx="12" fill="#1c2f4d" stroke="#ffffff" stroke-opacity=".55"/>
+    <text x="76" y="309" fill="#ffffff" font-size="19" font-weight="700">Un medio como interfaz de otro</text>
+    <text x="76" y="336" fill="#c6d5e8" font-size="14">Se navega un medio a través de otro</text>
+    <text x="470" y="309" fill="#5ce1e6" font-size="22" letter-spacing="4">●●●</text>
+    <text x="470" y="338" fill="#c6d5e8" font-size="15">El objeto 3D funciona como botón y menú</text>
+    <text x="830" y="309" fill="#ffab8b" font-size="22" letter-spacing="4">●●●</text>
+    <text x="830" y="338" fill="#c6d5e8" font-size="15">El texto funciona como mando musical</text>
+
+    <!-- Fila 3 -->
+    <rect x="54" y="376" width="1092" height="92" rx="12" fill="#16243c"/>
+    <text x="76" y="413" fill="#ffffff" font-size="19" font-weight="700">Un medio como envoltorio de otro</text>
+    <text x="76" y="440" fill="#c6d5e8" font-size="14">Un medio contiene y organiza a otro</text>
+    <text x="470" y="413" fill="#5ce1e6" font-size="22" letter-spacing="4">●●○</text>
+    <text x="470" y="442" fill="#c6d5e8" font-size="15">La escena envuelve la página (scroll)</text>
+    <text x="830" y="413" fill="#ffab8b" font-size="22" letter-spacing="4">●●○</text>
+    <text x="830" y="442" fill="#c6d5e8" font-size="15">Studio: generación dentro del multipista</text>
+
+    <!-- Fila 4 -->
+    <rect x="54" y="480" width="1092" height="92" rx="12" fill="#16243c"/>
+    <text x="76" y="517" fill="#ffffff" font-size="19" font-weight="700">Nuevas técnicas de interacción</text>
+    <text x="76" y="544" fill="#c6d5e8" font-size="14">Operaciones inexistentes en los medios previos</text>
+    <text x="470" y="517" fill="#5ce1e6" font-size="22" letter-spacing="4">●●●</text>
+    <text x="470" y="546" fill="#c6d5e8" font-size="15">Eventos, estados, física, controles de juego</text>
+    <text x="830" y="517" fill="#ffab8b" font-size="22" letter-spacing="4">●●○</text>
+    <text x="830" y="546" fill="#c6d5e8" font-size="15">Variantes, extensión, stems regenerables</text>
+
+    <text x="54" y="608" fill="#9fb4d3" font-size="14">Valoración cualitativa de la autora. Esquema elaborado con asistencia de IA. CC BY 4.0.</text>
+  </g>
+</svg>

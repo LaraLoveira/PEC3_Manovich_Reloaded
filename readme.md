@@ -1,4 +1,4 @@
-# Manovich Reloaded
+# PEC 3: Manovich Reloaded
 
 ## Del espacio 3D interactivo a la música generativa: dos casos de hibridación del software
 
@@ -13,7 +13,7 @@
 | **Actividad** | PEC3 – Hibridación de medios |
 | **Universidad** | Universitat Oberta de Catalunya (UOC) |
 
-![Ilustración conceptual: geometrías 3D y ondas sonoras conectadas por el software.](assets/portada.png)
+![Ilustración conceptual: geometrías 3D y ondas sonoras conectadas por el software.](assets/portada.jpg)
 
 *Ilustración de portada generada con ChatGPT (OpenAI).*
 
@@ -264,7 +264,6 @@ Pero también muestran algo que en 2013 apenas se intuía. Primero, que el **len
 
 ### Herramientas de IA
 
-- Anthropic. (2026). *Claude* (Opus 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai
 - OpenAI. (2026). *ChatGPT* [Modelo de lenguaje de gran tamaño]. https://chatgpt.com
 
 ---
@@ -273,9 +272,9 @@ Pero también muestran algo que en 2013 apenas se intuía. Primero, que el **len
 
 De acuerdo con la [guía de la Biblioteca de la UOC para citar la IA](https://uoc2thefuture.uoc.edu/es/recursos-conozco/citar-ia-trabajos-academicos/), declaro el siguiente uso:
 
-| Herramienta | Fecha y Uso |  |
+| Herramienta | Fecha | Uso |
 |---|---|---|
-| ChatGPT (OpenAI) | Revisión gramatical, esquemas de las figuras 1, 2, 4, 6 y 7 e ilustración de portada. |
+| ChatGPT (OpenAI) | 09/12/2026 | Revisión gramatical; esquemas de las figuras 1, 2, 4, 6 y 7; ilustración de portada. |
 
 Las valoraciones personales y la selección de los casos son responsabilidad de la autora. Todas las afirmaciones factuales se han contrastado con las fuentes enlazadas en la bibliografía. Las figuras elaboradas con IA son esquemas conceptuales y no capturas de las plataformas.
 

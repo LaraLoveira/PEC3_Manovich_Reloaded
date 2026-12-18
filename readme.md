@@ -17,7 +17,7 @@
 
 *Ilustración de portada generada con ChatGPT (OpenAI).*
 
-> **En 30 segundos.** Este ensayo se pone «las gafas de Manovich» para analizar dos casos que no aparecen en *El software toma el mando* (2013). **Spline** convierte una escena 3D en una interfaz web que reacciona a quien la visita. **Suno** convierte la escritura en un mando para componer música. En los dos casos, un medio pasa a funcionar como **interfaz de otro**, y de esa fusión aparecen operaciones que no existían en ninguno de los medios de partida. Eso es, según Manovich, lo que distingue la hibridación de la simple suma multimedia.
+> Este ensayo se pone «las gafas de Manovich» para analizar dos casos que no aparecen en *El software toma el mando* (2013). **Spline** convierte una escena 3D en una interfaz web que reacciona a quien la visita. **Suno** convierte la escritura en un mando para componer música. En los dos casos, un medio pasa a funcionar como **interfaz de otro**, y de esa fusión aparecen operaciones que no existían en ninguno de los medios de partida. Eso es, según Manovich, lo que distingue la hibridación de la simple suma multimedia.
 
 ## Índice
 
@@ -56,8 +56,6 @@ Para reconocer un caso híbrido usaré cinco preguntas, todas derivadas del libr
 3. ¿Qué técnicas son **específicas del medio** y cuáles son **independientes** de él (pp. 142–143)?
 4. Si un medio es «algoritmos + una estructura de datos» (sección «¿Qué es un “medio”?»), ¿qué algoritmos y qué datos lo forman aquí?
 5. ¿Hay **remezclabilidad profunda**, es decir, se mezclan métodos de trabajo y formas de representación, no solo contenidos (sección «Una remezclabilidad profunda»)?
-
-> **Nota sobre las citas.** Cito por la edición castellana de *El software toma el mando* (Editorial UOC, 2013). Indico la página cuando el pasaje aparece paginado en el material docente de la asignatura (Adell Español, 2024). En los demás casos indico la sección del libro, porque la edición digital (EPUB) no tiene paginación fija.
 
 ---
 

@@ -1,4 +1,4 @@
-# PEC 3: Manovich Reloaded
+# PEC3: Manovich Reloaded
 
 ## Del espacio 3D interactivo a la música generativa: dos casos de hibridación del software
 
@@ -57,6 +57,8 @@ Para reconocer un caso híbrido usaré cinco preguntas, todas derivadas del libr
 4. Si un medio es «algoritmos + una estructura de datos» (sección «¿Qué es un “medio”?»), ¿qué algoritmos y qué datos lo forman aquí?
 5. ¿Hay **remezclabilidad profunda**, es decir, se mezclan métodos de trabajo y formas de representación, no solo contenidos (sección «Una remezclabilidad profunda»)?
 
+> **Nota sobre las citas.** Cito por la edición castellana de *El software toma el mando* (Editorial UOC, 2013). Indico la página cuando el pasaje aparece paginado en el material docente de la asignatura (Adell Español, 2024). En los demás casos indico la sección del libro, porque la edición digital (EPUB) no tiene paginación fija.
+
 ---
 
 ## 2. Caso 1: Spline 3D
@@ -70,6 +72,10 @@ Para reconocer un caso híbrido usaré cinco preguntas, todas derivadas del libr
 **Enlaces:** [spline.design](https://spline.design/) · [Documentación](https://docs.spline.design/) · [Anuncio de Spline V2](https://spline.design/blog/spline-v2)
 
 ### 2.1. Qué es y cómo funciona
+
+![Captura del editor de Spline V2 con una escena 3D en el lienzo central, el panel del agente de IA y conexión MCP a la izquierda, la barra superior con pestañas de edición, código y render, y el panel derecho de iluminación, simulación física, diseño adaptable y variables.](assets/spline.png)
+
+*Figura 3. Interfaz real del editor de Spline V2: en un mismo entorno conviven el modelado 3D, el modo de código, la simulación física, las variables de datos, el ajuste adaptable y el agente de IA con soporte MCP. Captura propia.*
 
 Spline es una herramienta que funciona en el navegador para crear experiencias interactivas en 3D y 2D y publicarlas en la web, iOS y Android sin escribir código (Spline, s. f.-a). Dentro de un mismo editor se modelan objetos, se aplican materiales, luces y cámaras, y se añaden física y partículas. Lo decisivo, sin embargo, es lo que ocurre después: cada objeto puede tener **estados** y responder a **eventos**. La documentación enumera más de veinte tipos de evento, como el paso del ratón, el clic, el desplazamiento de la página, las colisiones, el arrastre, el cambio de una variable o la llamada a un *webhook* (Spline, s. f.-b). Desde 2022 incluye además controles de juego en primera y tercera persona, con gravedad y detección de colisiones (Spline, 2022).
 
@@ -94,7 +100,7 @@ flowchart LR
     R --> V
 ```
 
-*Figura 3. Bucle evento → acción → estado en una escena de Spline (diagrama Mermaid editable).*
+*Figura 4. Bucle evento → acción → estado en una escena de Spline (diagrama Mermaid editable).*
 
 ### 2.3. Análisis con las gafas de Manovich
 
@@ -120,11 +126,15 @@ Como persona interesada en el desarrollo web, Spline me parece un buen ejemplo d
 
 ![Esquema de Suno: escritura, composición, interpretación y producción convergen en un modelo generativo que produce canciones a partir de texto y permite iterar sobre ellas.](assets/suno-hibridacion.svg)
 
-*Figura 4. Esquema conceptual de Suno elaborado con asistencia de IA. No representa la arquitectura interna del modelo.*
+*Figura 5. Esquema conceptual de Suno elaborado con asistencia de IA. No representa la arquitectura interna del modelo.*
 
 **Enlaces:** [suno.com](https://suno.com/) · [Centro de ayuda](https://help.suno.com/) · [Suno v5.5](https://suno.com/blog/v5-5)
 
 ### 3.1. Qué es y cómo funciona
+
+![Captura de la interfaz de creación de Suno con el panel de letra etiquetada por secciones como Bridge y Chorus, la vista de forma de onda para extender la pista manteniendo o recreando tramos y el listado central con varias versiones generadas mediante los modelos v6-mini y v6.1.](assets/suno_ai.png)
+
+*Figura 6. Interfaz real de Suno en modo avanzado: la escritura estructurada con etiquetas (`[Bridge]`, `[Chorus]`, `[Outro]`) y las descripciones de estilo controlan la generación de varias versiones comparables sobre las que se puede extender, recrear fragmentos o emitir valoraciones. Captura propia.*
 
 Suno es una plataforma que genera canciones completas (instrumentación, voz cantada y mezcla) a partir de texto. Quien la usa escribe una descripción de estilo y, si quiere, su propia letra, que puede organizar con etiquetas estructurales como `[Verse]` o `[Chorus]`. También puede pedir una pieza instrumental (Suno, s. f.-a). El sistema devuelve varias versiones, que se pueden escuchar, descartar, extender o reutilizar (Suno, s. f.-b).
 
@@ -153,7 +163,7 @@ flowchart LR
     ST --> D["Otro DAW<br/>(import / export)"]
 ```
 
-*Figura 5. Ciclo de creación en Suno (diagrama Mermaid editable).*
+*Figura 7. Ciclo de creación en Suno (diagrama Mermaid editable).*
 
 ### 3.3. Análisis con las gafas de Manovich
 
@@ -187,7 +197,7 @@ En *El lenguaje de los nuevos medios*, Manovich (2001) propuso cinco principios 
 
 ![Matriz de estrategias de hibridación de Manovich aplicada a Spline y Suno.](assets/estrategias-hibridacion.svg)
 
-*Figura 6. Intensidad de cada estrategia de hibridación (Manovich, 2013, sección «Estrategias de hibridación») en los dos casos. Esquema elaborado con asistencia de IA.*
+*Figura 8. Intensidad de cada estrategia de hibridación (Manovich, 2013, sección «Estrategias de hibridación») en los dos casos. Esquema elaborado con asistencia de IA.*
 
 La diferencia más interesante está en la **variabilidad**. En Spline se manifiesta **al consumir**: la misma escena se comporta distinto según quién la visite. En Suno se manifiesta **al crear**: la canción terminada es fija, pero el proceso que lleva a ella es una búsqueda entre infinitas variantes.
 
@@ -199,7 +209,7 @@ El propio Manovich ya ensayó esta respuesta. *El software toma el mando* circul
 
 ![Línea temporal de los formatos de Manovich y maqueta de un hipotético libro-repositorio.](assets/manovich-reloaded-formato.svg)
 
-*Figura 7. Del libro cerrado al libro-repositorio. Maqueta hipotética elaborada con asistencia de IA.*
+*Figura 9. Del libro cerrado al libro-repositorio. Maqueta hipotética elaborada con asistencia de IA.*
 
 Mi propuesta es que hoy lo escribiría como un **repositorio vivo**, igual que este:
 
@@ -272,7 +282,7 @@ De acuerdo con la [guía de la Biblioteca de la UOC para citar la IA](https://uo
 
 | Herramienta | Fecha | Uso |
 |---|---|---|
-| ChatGPT (OpenAI) | 09/12/2026 | Revisión gramatical; esquemas de las figuras 1, 2, 4, 6 y 7; ilustración de portada. |
+| ChatGPT (OpenAI) | 09/12/2026 | Revisión gramatical; esquemas de las figuras 1, 2, 5, 8 y 9; ilustración de portada. |
 
 Las valoraciones personales y la selección de los casos son responsabilidad de la autora. Todas las afirmaciones factuales se han contrastado con las fuentes enlazadas en la bibliografía. Las figuras elaboradas con IA son esquemas conceptuales y no capturas de las plataformas.
 

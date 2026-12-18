@@ -13,7 +13,7 @@
 | **Actividad** | PEC3 – Hibridación de medios |
 | **Universidad** | Universitat Oberta de Catalunya (UOC) |
 
-![Ilustración conceptual: geometrías 3D y ondas sonoras conectadas por el software.](assets/portada.jpg)
+![Ilustración conceptual: geometrías 3D y ondas sonoras conectadas por el software.](assets/portada.png)
 
 *Ilustración de portada generada con ChatGPT (OpenAI).*
 

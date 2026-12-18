@@ -2,7 +2,7 @@
 
 ## Del espacio 3D interactivo a la música generativa: dos casos de hibridación del software
 
-[![Licencia: CC BY 4.0](https://img.shields.io/badge/Licencia-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/deed.es)
+[![Licencia: CC BY-SA 4.0](https://img.shields.io/badge/Licencia-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 ![Formato: Markdown](https://img.shields.io/badge/Formato-Markdown-blue.svg)
 ![Casos: Spline · Suno](https://img.shields.io/badge/Casos-Spline%20%C2%B7%20Suno-5ce1e6.svg)
 
@@ -15,7 +15,7 @@
 
 ![Ilustración conceptual: geometrías 3D y ondas sonoras conectadas por el software.](assets/portada.png)
 
-*Ilustración de portada generada con ChatGPT (OpenAI), 9 de diciembre de 2026.*
+*Ilustración de portada generada con ChatGPT (OpenAI).*
 
 > **En 30 segundos.** Este ensayo se pone «las gafas de Manovich» para analizar dos casos que no aparecen en *El software toma el mando* (2013). **Spline** convierte una escena 3D en una interfaz web que reacciona a quien la visita. **Suno** convierte la escritura en un mando para componer música. En los dos casos, un medio pasa a funcionar como **interfaz de otro**, y de esa fusión aparecen operaciones que no existían en ninguno de los medios de partida. Eso es, según Manovich, lo que distingue la hibridación de la simple suma multimedia.
 
@@ -37,7 +37,7 @@
 
 ### ¿Qué es la hibridación de medios?
 
-Para Manovich (2013), el ordenador no es un medio más, sino un **metamedio**: puede simular los medios anteriores y, a la vez, añadirles operaciones nuevas. Cuando todos los medios se convierten en software, comparten un mismo entorno y pueden mezclarse a un nivel mucho más profundo que el de la simple yuxtaposición. Manovich lo resume así: en los medios híbridos, «los lenguajes de medios previamente distintos se unen» (2013, p. 169, trad. propia). Esos lenguajes intercambian propiedades y generan estructuras nuevas, hasta el punto de que el autor habla de «especies» de medios híbridos (p. 192).
+Para Manovich (2013), el ordenador no es un medio más, sino un **metamedio**: puede simular los medios anteriores y, a la vez, añadirles operaciones nuevas. Cuando todos los medios se convierten en software, comparten un mismo entorno y pueden mezclarse a un nivel mucho más profundo que el de la simple yuxtaposición. Manovich lo resume así: en los medios híbridos, las técnicas y tradiciones de distintos medios «se unen y dan pie a nuevas gestalts de medios» (2013, sección «Comparación entre hibridez y multimedia»). Esos lenguajes intercambian propiedades y generan estructuras nuevas, hasta el punto de que el autor habla de «especies» de medios híbridos (sección «La evolución del metamedio ordenador»).
 
 ### ¿Cómo distinguirla de la multimedia y de la remediación?
 
@@ -45,19 +45,19 @@ Para Manovich (2013), el ordenador no es un medio más, sino un **metamedio**: p
 
 *Figura 1. Tres relaciones entre medios. Esquema elaborado con asistencia de IA a partir de Manovich (2013) y Bolter y Grusin (1999).*
 
-- **Multimedia.** Varios contenidos (texto, imagen, sonido) conviven en un mismo documento, pero cada uno conserva su lenguaje (Manovich, 2013, p. 171). Una web con un vídeo incrustado y un párrafo debajo es multimedia.
+- **Multimedia.** Varios contenidos (texto, imagen, sonido) conviven en un mismo documento, pero cada uno conserva su lenguaje (Manovich, 2013, sección «Comparación entre hibridez y multimedia»). Una web con un vídeo incrustado y un párrafo debajo es multimedia.
 - **Remediación.** Un medio nuevo representa a otro anterior: la interfaz de un editor de audio que imita una mesa de mezclas, por ejemplo (Bolter y Grusin, 1999).
-- **Hibridación.** Las técnicas de un medio empiezan a operar sobre otro y el resultado ya no es ninguno de los dos. El ejemplo fundacional de Manovich es el *Aspen Movie Map* (1978), que no era ni un mapa ni una película, sino un híbrido nuevo (p. 176).
+- **Hibridación.** Las técnicas de un medio empiezan a operar sobre otro y el resultado ya no es ninguno de los dos. Manovich sitúa el punto de partida de esta etapa en el *Aspen Movie Map* (1978-1979), que combinaba vídeo de las calles de Aspen, fotografías fijas y un mapa de navegación (sección «Comparación entre hibridez y multimedia»).
 
 Para reconocer un caso híbrido usaré cinco preguntas, todas derivadas del libro:
 
 1. ¿Se mezclan **contenidos** o se mezclan **lenguajes y operaciones**?
-2. ¿Qué **estrategia de hibridación** se observa (pp. 195–197)?
-3. ¿Qué técnicas son **específicas del medio** y cuáles son **independientes** de él (pp. 110–112)?
-4. Si un medio es «algoritmos + una estructura de datos» (p. 207), ¿qué algoritmos y qué datos lo forman aquí?
-5. ¿Hay **remezcla profunda**, es decir, se mezclan métodos de trabajo y formas de representación, no solo materiales (pp. 267 y ss.)?
+2. ¿Qué **estrategia de hibridación** se observa (sección «Estrategias de hibridación»)?
+3. ¿Qué técnicas son **específicas del medio** y cuáles son **independientes** de él (pp. 142–143)?
+4. Si un medio es «algoritmos + una estructura de datos» (sección «¿Qué es un “medio”?»), ¿qué algoritmos y qué datos lo forman aquí?
+5. ¿Hay **remezclabilidad profunda**, es decir, se mezclan métodos de trabajo y formas de representación, no solo contenidos (sección «Una remezclabilidad profunda»)?
 
-> **Nota sobre las páginas.** Cito por la edición inglesa en acceso abierto (Bloomsbury, 2013), disponible en [OAPEN](https://library.oapen.org/handle/20.500.12657/58738). La paginación de la traducción castellana (Editorial UOC) es distinta.
+> **Nota sobre las citas.** Cito por la edición castellana de *El software toma el mando* (Editorial UOC, 2013). Indico la página cuando el pasaje aparece paginado en el material docente de la asignatura (Adell Español, 2024). En los demás casos indico la sección del libro, porque la edición digital (EPUB) no tiene paginación fija.
 
 ---
 
@@ -75,7 +75,7 @@ Para reconocer un caso híbrido usaré cinco preguntas, todas derivadas del libr
 
 Spline es una herramienta que funciona en el navegador para crear experiencias interactivas en 3D y 2D y publicarlas en la web, iOS y Android sin escribir código (Spline, s. f.-a). Dentro de un mismo editor se modelan objetos, se aplican materiales, luces y cámaras, y se añaden física y partículas. Lo decisivo, sin embargo, es lo que ocurre después: cada objeto puede tener **estados** y responder a **eventos**. La documentación enumera más de veinte tipos de evento, como el paso del ratón, el clic, el desplazamiento de la página, las colisiones, el arrastre, el cambio de una variable o la llamada a un *webhook* (Spline, s. f.-b). Desde 2022 incluye además controles de juego en primera y tercera persona, con gravedad y detección de colisiones (Spline, 2022).
 
-La escena no se exporta como un vídeo, sino como un objeto vivo que el navegador calcula en tiempo real. En agosto de 2026, Spline V2 rehízo el motor de render sobre WebGPU e incorporó un agente de IA capaz de construir escenas interactivas con eventos y estados. También un servidor MCP que permite a herramientas externas, como Claude, ChatGPT o Cursor, controlar el editor (Spline, 2026).
+La escena no se exporta como un vídeo, sino como un objeto vivo que el navegador calcula en tiempo real. En agosto de 2026, Spline V2 rehízo el motor de render sobre WebGPU e incorporó un agente de IA capaz de construir escenas interactivas con eventos y estados. También un servidor MCP que permite a herramientas externas, como Claude Code, ChatGPT o Cursor, controlar el editor (Spline, 2026).
 
 ### 2.2. Medios y técnicas que convergen
 
@@ -102,31 +102,15 @@ flowchart LR
 
 **¿Multimedia o hibridación?** Si una web incrusta un vídeo de un objeto 3D girando, tenemos multimedia: el vídeo y la página conviven, pero no se tocan. En Spline ocurre algo distinto: la lógica de eventos del desarrollo web pasa a gobernar la animación, y la física del videojuego pasa a gobernar el diseño gráfico. Como el *Aspen Movie Map*, una escena de Spline no es un vídeo, ni una página, ni un juego, sino un híbrido entre los tres.
 
-**Estrategia.** La más clara es usar **un medio como interfaz de otro** (Manovich, 2013, p. 196). El objeto 3D deja de ser una ilustración y pasa a ser el botón, el menú o la barra de progreso de la página. Cuando la escena reacciona al *scroll*, además, el espacio 3D **envuelve** el contenido web (p. 196). Y los controles de juego introducen formas de **navegar** que no existían ni en el diseño gráfico ni en la web clásica (p. 197).
+**Estrategia.** La más clara es usar **un medio como interfaz de otro** (Manovich, 2013, sección «Estrategias de hibridación»). El objeto 3D deja de ser una ilustración y pasa a ser el botón, el menú o la barra de progreso de la página. Cuando la escena reacciona al *scroll*, además, el espacio 3D funciona como **envoltorio** del contenido web. Y los controles de juego introducen formas de **navegar** que no existían ni en el diseño gráfico ni en la web clásica (sección «Estrategias de hibridación»).
 
-**Técnicas independientes del medio.** Modelar o iluminar son técnicas específicas de la imagen 3D. Pero los estados, las variables, la interpolación o la lógica condicional funcionan igual sobre una posición, un color o un texto (pp. 110–112). En Spline, una variable puede controlar la posición, la escala o la rotación de un objeto (Spline, s. f.-c). La fórmula «algoritmos + estructura de datos» (p. 207) se cumple al pie de la letra: la escena es un grafo de objetos con propiedades, y la interactividad es el conjunto de reglas que las modifican.
+**Técnicas independientes del medio.** Modelar o iluminar son técnicas específicas de la imagen 3D. Pero los estados, las variables, la interpolación o la lógica condicional funcionan igual sobre una posición, un color o un texto (Manovich, 2013, pp. 142–143). En Spline, una variable puede controlar la posición, la escala o la rotación de un objeto (Spline, s. f.-c). La fórmula «Medio = algoritmos + una estructura de datos» (Manovich, 2013, sección «¿Qué es un “medio”?») se cumple al pie de la letra: la escena es un grafo de objetos con propiedades, y la interactividad es el conjunto de reglas que las modifican.
 
-**Remezcla profunda.** Lo que se mezcla no son contenidos, sino **métodos de trabajo**: el *keyframe* del animador, el motor físico del desarrollador de juegos y el *listener* del programador web conviven en un mismo panel (pp. 267 y ss.). Con Spline V2 aparece una capa más, porque la escena también puede describirse en lenguaje natural y un agente la construye. Es una hibridación de segundo grado: el texto se convierte en interfaz de un medio que ya era híbrido.
+**Remezclabilidad profunda.** Lo que se mezcla no son contenidos, sino **métodos de trabajo**: el *keyframe* del animador, el motor físico del desarrollador de juegos y el *listener* del programador web conviven en un mismo panel (Manovich, 2013, sección «Una remezclabilidad profunda»). Con Spline V2 aparece una capa más, porque la escena también puede describirse en lenguaje natural y un agente la construye. Es una hibridación de segundo grado: el texto se convierte en interfaz de un medio que ya era híbrido.
 
-**¿Nuevo lenguaje?** Creo que sí: un diseño ya no se define por cómo se ve, sino por **cómo se comporta**. El diseñador escribe reglas en lugar de fijar fotogramas, lo que encaja con la idea de Manovich de que, con el software, los medios dejan de ser documentos cerrados y pasan a ser *performances* que se ejecutan en cada visita (2013, pp. 33 y ss.).
+**¿Nuevo lenguaje?** Creo que sí: un diseño ya no se define por cómo se ve, sino por **cómo se comporta**. El diseñador escribe reglas en lugar de fijar fotogramas, lo que encaja con la idea de Manovich de que, con el software, los medios dejan de ser documentos cerrados y pasan a ser «ejecuciones del software» que se producen en tiempo real en cada visita (2013, sección «De los documentos a la ejecución»).
 
-### 2.4. Cuaderno de pruebas
-
-<details>
-<summary><strong>Prueba propia con Spline (desplegar)</strong></summary>
-
-**Procedimiento:** crear una escena con un objeto y dos estados (reposo y activo), asignar un evento *Mouse Hover* y otro *Scroll*, publicarla y compararla con una exportación en vídeo de la misma animación.
-
-| Evidencia | Observación |
-|---|---|
-| Fecha y enlace a la escena | *[completar]* |
-| Acción realizada | *[completar]* |
-| Transformación observada | *[completar]* |
-| Qué permite la escena que no permite el vídeo | *[completar]* |
-
-</details>
-
-### 2.5. Valoración personal
+### 2.4. Valoración personal
 
 Como persona interesada en el desarrollo web, Spline me parece un buen ejemplo de cómo la hibridación cambia **quién** puede hacer qué: tareas que antes exigían programar WebGL a mano ahora están al alcance de alguien con formación en diseño. Pero la hibridación también tiene un coste. Una escena 3D pesa más que una imagen, consume batería en el móvil y puede ser difícil de usar con teclado o lector de pantalla. Si se respeta la preferencia de «movimiento reducido» del sistema y se ofrece una alternativa estática, la escena 3D amplía el lenguaje web. Si no, se queda en efecto decorativo. A mi juicio, la hibridación es valiosa cuando el comportamiento **comunica algo** (cómo funciona un producto, qué pasa si tocas una pieza), y no solo cuando impresiona.
 
@@ -146,7 +130,7 @@ Como persona interesada en el desarrollo web, Spline me parece un buen ejemplo d
 
 Suno es una plataforma que genera canciones completas (instrumentación, voz cantada y mezcla) a partir de texto. Quien la usa escribe una descripción de estilo y, si quiere, su propia letra, que puede organizar con etiquetas estructurales como `[Verse]` o `[Chorus]`. También puede pedir una pieza instrumental (Suno, s. f.-a). El sistema devuelve varias versiones, que se pueden escuchar, descartar, extender o reutilizar (Suno, s. f.-b).
 
-Su evolución reciente es muy reveladora. En 2024, la versión v3 ya producía canciones completas con indicaciones breves (Freyberg, 2024). En septiembre de 2025, la empresa lanzó **Suno Studio**, presentado como una «estación de trabajo de audio generativa»: un editor multipista que genera pistas separadas (*stems*) de voz, batería o sintetizador y las exporta en audio y MIDI a otros programas (Suno, 2025). En marzo de 2026, la v5.5 permitió afinar el modelo con canciones propias (Shulman, 2026). Por último, tras el acuerdo con Warner Music Group de noviembre de 2025, en septiembre de 2026 Suno sustituyó todos sus modelos por la familia **v6**, entrenada con catálogo licenciado de Warner, BMG y Believe y con las preferencias de usuarios que eligen entre dos versiones generadas (Music Business Worldwide, 2025, 2026).
+Su evolución reciente es muy reveladora. En 2024, la versión v3 ya producía canciones completas con indicaciones breves (Freyberg, 2024). En septiembre de 2025, la empresa lanzó **Suno Studio**, presentado como una «estación de trabajo de audio generativa»: un editor multipista que genera pistas separadas (*stems*) de voz, batería o sintetizador y las exporta en audio y MIDI a otros programas (Suno, 2025). En marzo de 2026, la v5.5 permitió afinar el modelo con canciones propias (Shulman, 2026a). Por último, tras el acuerdo con Warner Music Group de noviembre de 2025, en septiembre de 2026 Suno lanzó la familia **v6** y anunció que retiraría todos los modelos anteriores. La v6 se desarrolló con catálogo licenciado de Warner, BMG y Believe y se ajusta con las preferencias de usuarios que eligen entre dos versiones generadas (Shulman, 2026b; Music Business Worldwide, 2025, 2026).
 
 ### 3.2. Medios y técnicas que convergen
 
@@ -177,32 +161,15 @@ flowchart LR
 
 **¿Multimedia, remediación o hibridación?** Una canción con letra es, en sí, una combinación tradicional de texto y música: eso no sería nada nuevo. Tampoco basta hablar de remediación, porque Suno no imita el estudio de grabación, sino que **lo esquiva**. Lo híbrido está en el proceso: el lenguaje escrito, que siempre había **descrito** la música (en críticas, partituras o notas de producción), ahora la **produce**. La escritura deja de ser un medio paralelo y pasa a ser el mando del medio sonoro.
 
-**Estrategia.** De nuevo, **un medio como interfaz de otro** (Manovich, 2013, p. 196), pero llevado al extremo. En Spline el 3D es la interfaz de la web; en Suno el texto es la interfaz de la música. Suno Studio añade la estrategia del **envoltorio**: lo generado se integra en una línea de tiempo multipista clásica, de modo que el modelo generativo queda «dentro» de la remediación de un estudio.
+**Estrategia.** De nuevo, **un medio como interfaz de otro** (Manovich, 2013, sección «Estrategias de hibridación»), pero llevado al extremo. En Spline el 3D es la interfaz de la web; en Suno el texto es la interfaz de la música. Suno Studio añade la estrategia del **envoltorio**: lo generado se integra en una línea de tiempo multipista clásica, de modo que el modelo generativo queda «dentro» de la remediación de un estudio.
 
-**Técnicas independientes del medio.** Ritmo, timbre y armonía son técnicas específicas del sonido. Pero generar variantes, elegir entre ellas, extender un fragmento o reutilizar un *prompt* son operaciones que el mismo tipo de software aplica hoy a imagen, vídeo, código o 3D (Manovich, 2013, pp. 110–112). La IA generativa es, en este sentido, la técnica independiente del medio más poderosa hasta ahora.
+**Técnicas independientes del medio.** Ritmo, timbre y armonía son técnicas específicas del sonido. Pero generar variantes, elegir entre ellas, extender un fragmento o reutilizar un *prompt* son operaciones que el mismo tipo de software aplica hoy a imagen, vídeo, código o 3D (Manovich, 2013, pp. 142–143). La IA generativa es, en este sentido, la técnica independiente del medio más poderosa hasta ahora.
 
-**Remezcla profunda.** Manovich y Arielli (2024, cap. 7) explican la IA generativa como una continuación de la lógica digital de **separar y recombinar**: el modelo aprende patrones de millones de obras y los reensambla. Los *stems* de Suno Studio llevan esa lógica al usuario, porque cada canción puede descomponerse en capas que se regeneran por separado y que se exportan como audio y MIDI a otro programa. Esto conecta con la importancia que Manovich da a los formatos estándar como condición de interoperabilidad (2013, p. 215) y con el flujo de trabajo *import/export* del capítulo 5.
+**Remezclabilidad profunda.** Manovich y Arielli (2024, cap. 7) explican la IA generativa como una continuación de la lógica digital de **separar y recombinar**: el modelo aprende patrones de millones de obras y los reensambla. Los *stems* de Suno Studio llevan esa lógica al usuario, porque cada canción puede descomponerse en capas que se regeneran por separado y que se exportan como audio y MIDI a otro programa. Esto conecta con la importancia que Manovich da a los formatos de archivo (2013, sección «Formatos de archivo») y con el flujo de trabajo de importación y exportación entre aplicaciones (sección «Importar/exportar: el flujo de trabajo del diseño»).
 
 **¿Cambia el papel del autor?** Sí. Componer pasa a parecerse a **dirigir**: formular, escuchar, seleccionar y corregir. Y en la v6 hay un elemento de cultura participativa poco visible: cada vez que alguien elige entre dos versiones, alimenta el modelo que usarán todos (Music Business Worldwide, 2026). El *crowdsourcing* ya no ocurre solo en el contenido, sino en el propio instrumento.
 
-### 3.4. Cuaderno de pruebas
-
-<details>
-<summary><strong>Prueba propia con Suno (desplegar)</strong></summary>
-
-**Procedimiento:** generar una pieza instrumental con una descripción propia y cambiar **una sola** característica (por ejemplo, el tempo o el carácter rítmico). Escuchar las dos versiones y anotar qué ha cambiado además de lo pedido. No usar nombres de artistas, letras ajenas ni voces de terceros.
-
-| Evidencia | Observación |
-|---|---|
-| Modelo y fecha | *[completar]* |
-| Indicación original | *[completar]* |
-| Indicación modificada | *[completar]* |
-| Diferencias y límites del control | *[completar]* |
-| Enlace a los resultados (si se pueden compartir) | *[completar]* |
-
-</details>
-
-### 3.5. Valoración personal
+### 3.4. Valoración personal
 
 Suno me interesa porque democratiza la producción musical de forma radical: alguien sin formación puede obtener en segundos una canción que suena profesional. Pero esa facilidad plantea dudas que no se pueden ignorar. La primera es de **control**: describir no es lo mismo que componer, y el resultado depende de decisiones estéticas que toma el modelo, no la persona. La segunda es de **autoría y legitimidad**. El propio recorrido de la empresa (demandas de las discográficas en 2024, acuerdos y modelos licenciados en 2025 y 2026, y Universal y Sony todavía en litigio cuando se lanzó la v6) muestra que el debate sobre con qué música se entrena un modelo está lejos de cerrarse. Creo que el caso más interesante no es la canción generada «de un solo clic», sino Suno Studio: cuando lo generado vuelve a ser material editable, la IA deja de sustituir al músico y se convierte en un instrumento más.
 
@@ -222,7 +189,7 @@ En *El lenguaje de los nuevos medios*, Manovich (2001) propuso cinco principios 
 
 ![Matriz de estrategias de hibridación de Manovich aplicada a Spline y Suno.](assets/estrategias-hibridacion.svg)
 
-*Figura 6. Intensidad de cada estrategia de hibridación (Manovich, 2013, pp. 195–197) en los dos casos. Esquema elaborado con asistencia de IA.*
+*Figura 6. Intensidad de cada estrategia de hibridación (Manovich, 2013, sección «Estrategias de hibridación») en los dos casos. Esquema elaborado con asistencia de IA.*
 
 La diferencia más interesante está en la **variabilidad**. En Spline se manifiesta **al consumir**: la misma escena se comporta distinto según quién la visite. En Suno se manifiesta **al crear**: la canción terminada es fija, pero el proceso que lleva a ella es una búsqueda entre infinitas variantes.
 
@@ -230,7 +197,7 @@ La diferencia más interesante está en la **variabilidad**. En Spline se manifi
 
 ## 5. ¿Y si Manovich escribiera hoy el libro?
 
-El propio Manovich ya ensayó esta respuesta. *El software toma el mando* circuló primero, en 2008, como borrador en PDF con licencia Creative Commons y con número de versión, como si fuera un programa (Manovich, 2008). La edición de 2013 se publicó en acceso abierto con licencia CC BY-NC. Y *Artificial Aesthetics* se fue publicando capítulo a capítulo en la web entre 2021 y 2024 (Manovich y Arielli, 2024). Incluso hay comunidades que traducen el libro de forma colaborativa en GitHub, como el proyecto de traducción al japonés [STCja](https://github.com/sugi2000/STCja).
+El propio Manovich ya ensayó esta respuesta. *El software toma el mando* circuló primero, en 2008, como borrador en PDF con licencia Creative Commons y con número de versión, como si fuera un programa (Manovich, 2008). La edición de 2013 se publicó en acceso abierto con licencia CC BY-NC. Y *Artificial Aesthetics* se fue publicando capítulo a capítulo en la web entre 2021 y 2024 (Manovich y Arielli, 2024). Incluso hay una traducción al japonés publicada en GitHub con licencia Creative Commons, el proyecto [STCja](https://github.com/sugi2000/STCja) (Sugimoto, 2014).
 
 ![Línea temporal de los formatos de Manovich y maqueta de un hipotético libro-repositorio.](assets/manovich-reloaded-formato.svg)
 
@@ -243,7 +210,7 @@ Mi propuesta es que hoy lo escribiría como un **repositorio vivo**, igual que e
 - **Issues** para que los lectores propongan casos nuevos (como esta misma PEC) y **pull requests** revisadas por el autor.
 - **Licencia Creative Commons**, que permita bifurcar el libro en traducciones o versiones temáticas.
 
-Es la misma lógica con la que se construyó Linux: un núcleo inicial abierto que crece gracias a una comunidad (Torvalds, s. f.). El libro dejaría de ser un objeto terminado y se comportaría como un programa, algo que el propio Manovich ya anunciaba en 2008, cuando advertía de que su texto recibiría periódicamente nuevas «funciones» y correcciones de errores (Manovich, 2008).
+Es la misma lógica con la que se construyó Linux: un núcleo inicial abierto que crece gracias a una comunidad (Torvalds, 1991-1992). El libro dejaría de ser un objeto terminado y se comportaría como un programa, algo que el propio Manovich ya anunciaba en 2008, cuando advertía de que su texto recibiría periódicamente nuevas «funciones» y correcciones de errores (Manovich, 2008).
 
 ---
 
@@ -267,17 +234,19 @@ Pero también muestran algo que en 2013 apenas se intuía. Primero, que el **len
 
 ### Marco teórico
 
+- Adell Español, F. (2024). *Fundamentos y evolución de la multimedia* [Recurso de aprendizaje textual] (1.ª ed.). Universitat Oberta de Catalunya (FUOC).
 - Bolter, J. D., y Grusin, R. (1999). *Remediation: Understanding new media*. MIT Press.
 - Manovich, L. (2001). *The language of new media*. MIT Press. [Ed. cast.: *El lenguaje de los nuevos medios de comunicación*. Paidós, 2005].
 - Manovich, L. (2008). *Software takes command* (versión del 20 de noviembre de 2008) [Borrador con licencia CC BY-NC-ND 3.0]. http://manovich.net/
-- Manovich, L. (2013). *Software takes command*. Bloomsbury Academic. https://library.oapen.org/handle/20.500.12657/58738 [Ed. cast.: *El software toma el mando*. Editorial UOC, 2013].
+- Manovich, L. (2013). *El software toma el mando* (Y. Garcia Porres, Trad.). Editorial UOC. [Ed. original: *Software takes command*. Bloomsbury Academic, 2013].
 - Manovich, L., y Arielli, E. (2024). *Artificial aesthetics: Generative AI, art and visual media*. https://manovich.net/index.php/projects/artificial-aesthetics
-- Torvalds, L. (s. f.). *Linux history* [Recopilación de mensajes de 1991-1992]. Recuperado el 15 de diciembre de 2026 de https://www.cs.cmu.edu/~awb/linux.history.html
+- Sugimoto, T. (Trad.). (2014). *STCja* [Traducción al japonés de *Software takes command*, de L. Manovich; repositorio de GitHub]. https://github.com/sugi2000/STCja
+- Torvalds, L. (1991-1992). *Linux history* [Recopilación de mensajes]. Recuperado el 15 de diciembre de 2026 de https://www.cs.cmu.edu/~awb/linux.history.html
 
 ### Caso 1: Spline
 
 - Spline. (2022, 17 de agosto). *Game Controls feature introduction*. https://updates.spline.design/changelog/game-controls-feature-introduction
-- Spline. (2026, 20 de agosto). *Spline V2*. https://spline.design/blog/spline-v2
+- Spline. (2026, 20 de agosto). *Introducing Spline V2*. https://spline.design/blog/spline-v2
 - Spline. (s. f.-a). *Getting started*. Recuperado el 15 de diciembre de 2026 de https://docs.spline.design/
 - Spline. (s. f.-b). *Events & interactivity*. Recuperado el 15 de diciembre de 2026 de https://docs.spline.design/interaction-states-events-and-actions/concepts/events-interactivity
 - Spline. (s. f.-c). *Variables*. Recuperado el 9 de diciembre de 2026 de https://docs.spline.design/interaction-states-events-and-actions/variables-and-data/variables
@@ -287,13 +256,15 @@ Pero también muestran algo que en 2013 apenas se intuía. Primero, que el **len
 - Freyberg, K. (2024, 21 de marzo). *Introducing v3*. Suno. https://suno.com/blog/v3
 - Music Business Worldwide. (2025, 25 de noviembre). *Warner Music Group strikes 'landmark' deal with Suno; settles copyright lawsuit against AI music generator*. https://www.musicbusinessworldwide.com/warner-music-group-settles-with-suno-strikes-first-of-its-kind-deal-with-ai-song-generator/
 - Music Business Worldwide. (2026, 9 de septiembre). *Suno launches v6 AI music models in partnership with WMG, BMG, and Believe*. https://musicbusinessworldwide.com/suno-v6-ai-music-models-launch-in-partnership-with-wmg-bmg-and-believe
-- Shulman, M. (2026, 26 de marzo). *Suno v5.5: More expressive. More you*. Suno. https://suno.com/blog/v5-5
-- Suno. (2025, 25 de septiembre). *Suno introduces "Suno Studio", a generative audio workstation built for all creatives* [Nota de prensa]. PR Newswire. https://finanzen.net/nachricht/aktien/suno-introduces-suno-studio-a-generative-audio-workstation-built-for-all-creatives-from-seasoned-pros-to-aspiring-artists-14895435
+- Shulman, M. (2026a, 26 de marzo). *Suno v5.5: More expressive. More you*. Suno. https://suno.com/blog/v5-5
+- Shulman, M. (2026b, 9 de septiembre). *Introducing v6*. Suno. https://suno.com/blog/introducing-v6
+- Suno. (2025, 25 de septiembre). *Suno introduces "Suno Studio", a generative audio workstation built for all creatives, from seasoned pros to aspiring artists* [Nota de prensa]. PR Newswire. https://www.prnewswire.com/news-releases/suno-introduces-suno-studio-a-generative-audio-workstation-built-for-all-creatives-from-seasoned-pros-to-aspiring-artists-302567486.html
 - Suno. (s. f.-a). *Can I use my own lyrics?* Recuperado el 9 de diciembre de 2026 de https://help.suno.com/en/articles/2415873
 - Suno. (s. f.-b). *How do I make my song longer?* Recuperado el 9 de diciembre de 2026 de https://help.suno.com/en/articles/2409601
 
 ### Herramientas de IA
 
+- Anthropic. (2026). *Claude* (Opus 5.5) [Modelo de lenguaje de gran tamaño]. https://claude.ai
 - OpenAI. (2026). *ChatGPT* [Modelo de lenguaje de gran tamaño]. https://chatgpt.com
 
 ---
@@ -302,16 +273,16 @@ Pero también muestran algo que en 2013 apenas se intuía. Primero, que el **len
 
 De acuerdo con la [guía de la Biblioteca de la UOC para citar la IA](https://uoc2thefuture.uoc.edu/es/recursos-conozco/citar-ia-trabajos-academicos/), declaro el siguiente uso:
 
-| Herramienta | Fecha | Uso |
+| Herramienta | Fecha y Uso |  |
 |---|---|---|
-| ChatGPT (OpenAI) | 9/12/2026 | Revisión gramatical, esquemas de las figuras 2 y 4 e ilustración de portada. |
+| ChatGPT (OpenAI) | Revisión gramatical, esquemas de las figuras 1, 2, 4, 6 y 7 e ilustración de portada. |
 
-Las valoraciones personales, la selección de los casos y las pruebas del «Cuaderno de pruebas» son responsabilidad de la autora. Todas las afirmaciones factuales se han contrastado con las fuentes enlazadas en la bibliografía. Las figuras elaboradas con IA son esquemas conceptuales y no capturas de las plataformas.
+Las valoraciones personales y la selección de los casos son responsabilidad de la autora. Todas las afirmaciones factuales se han contrastado con las fuentes enlazadas en la bibliografía. Las figuras elaboradas con IA son esquemas conceptuales y no capturas de las plataformas.
 
 ---
 
 ## 9. Licencia
 
-Las aportaciones originales de este repositorio (texto y esquemas) se publican bajo licencia [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.es). Puedes compartirlas y adaptarlas citando la autoría. Las marcas, citas y recursos de terceros (Spline, Suno, Manovich y demás fuentes) conservan sus propias licencias y derechos.
+Las aportaciones originales de este repositorio (texto y esquemas) se publican bajo licencia [Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es), la misma que figura en el archivo [LICENSE](LICENSE). Puedes compartirlas y adaptarlas citando la autoría y publicando las obras derivadas con la misma licencia. Las marcas, citas y recursos de terceros (Spline, Suno, Manovich y demás fuentes) conservan sus propias licencias y derechos.
 
 ¿Conoces otro caso de hibridación que encajaría en un *Manovich Reloaded*? Abre un [*issue*](https://github.com/LaraLoveira/PEC3_Manovich_Reloaded/issues) y proponlo :)
